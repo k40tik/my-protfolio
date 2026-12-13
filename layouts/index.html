@@ -172,7 +172,7 @@
 
 <article class="flex flex-col items-center justify-center text-center">
   {{ partial "profile.html" (dict "align" "center" "context" .) }}
-  <section class="prose dark:prose-invert">{{ .Content | emojify }}</section>
+  <section class="prose dark:prose-invert">{{ .Content }}</section>
 </article>
 
 <section class="activities-section" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.08);">
