@@ -1,6 +1,6 @@
 +++
 date = '2026-12-21T19:36:16+03:00'
-draft = false
+draft = true
 title = 'ShadowGate 2 — HackSmarter'
 tags = ["HackSmarter", "Windows", "Medium", "Active Directory", "SQL Injection", "LLMNR Poisoning", "Responder", "NTLMv2", "BloodHound", "ACL Abuse", "MSSQL", "AD CS", "ESC3", "ESC7", "Certipy", "Impacket", "WinRM", "Privilege Escalation", "CTF Writeup"]
 feature = 'feature.png'
